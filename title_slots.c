@@ -1565,7 +1565,7 @@ int main_title(void)
     printf(L"                                        PRESS  %lc ENTER %lc           \n", vl, vl);
     printf(L"                                               %lc%lc%lc%lc%lc%lc%lc%lc%lc                 \n", ur, hl, hl, 196, hl, hl, hl, hl, ul);
     
-    printf("\n                                        PRESS   ENTER\n")
+    printf("\n                                        PRESS   ENTER\n");
     
     printf("                                                                \n");
     printf("                                        PRESS 4 TO CLOSE THIS APP    \n\n\n");
