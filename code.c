@@ -939,7 +939,7 @@ void play(int slot_num, Playdata Play_Data)
             end = 0;
             break;
         case 'b':
-            fighter(Play_Data);
+            //fighter(Play_Data);
             end = 0;
             break;
         case 'c':
