@@ -1,7 +1,7 @@
 #ifndef SHARED_H
 #define SHARED_H
 
-struct play_data
+extern struct play_data
 {
     int slot;
     int world;
@@ -17,18 +17,18 @@ struct play_data
     int bg;
 };
 typedef struct play_data Playdata;
-void cls(void);
+extern void cls(void);
 
-const wchar_t vl;
-const wchar_t hl;
-const wchar_t ul;
-const wchar_t ur;
-const wchar_t dl;
-const wchar_t dr;
-const wchar_t cr;
-const wchar_t tu;
-const wchar_t td;
-const wchar_t tl;
-const wchar_t tr;
+extern const wchar_t vl;
+extern const wchar_t hl;
+extern const wchar_t ul;
+extern const wchar_t ur;
+extern const wchar_t dl;
+extern const wchar_t dr;
+extern const wchar_t cr;
+extern const wchar_t tu;
+extern const wchar_t td;
+extern const wchar_t tl;
+extern const wchar_t tr;
 
 #endif
